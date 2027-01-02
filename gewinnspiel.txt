@@ -1,3 +1,9 @@
 # Aktuelles Gewinnspiel für janeli301.de
 # Leer (nur Kommentare) = kein Gewinnspiel: Link und Boxen sind ausgeblendet.
 # Format: "bis: JJJJ-MM-TT" (danach blendet sich alles aus), dann erste Zeile = Titel, jede weitere Zeile = eine Angabe.
+bis: 2027-01-03
+Großer Topf beim Neujahrs-Finale
+Preise: ASUS ROG Spatha X MMO-Maus, Little Nightmares III Tasche, signierte limitierte Postkarte, Jelly-Sweet-Gummis, Eis-Keycap und Squid Game Watermelon Energy Drink (alles zusammen ein Gewinn)
+Teilnahme: mit den Losen aus dem Chatzeroth-Adventskalender per !einsetzen <anzahl>, solange der Topf im Stream offen ist
+Ende: der Topf schließt am 3. Januar 2027 spätestens um 16 Uhr, danach wird live gezogen
+Teilnahme ab 18 Jahren, der Gewinner muss bei der Ziehung im Stream sein
