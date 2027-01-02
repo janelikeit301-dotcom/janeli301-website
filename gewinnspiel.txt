@@ -1,0 +1,3 @@
+# Aktuelles Gewinnspiel für janeli301.de
+# Leer (nur Kommentare) = kein Gewinnspiel: Link und Boxen sind ausgeblendet.
+# Format: "bis: JJJJ-MM-TT" (danach blendet sich alles aus), dann erste Zeile = Titel, jede weitere Zeile = eine Angabe.
